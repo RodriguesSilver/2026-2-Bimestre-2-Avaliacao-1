@@ -66,7 +66,7 @@ Ao executar a bateria de testes localmente no Python com `PADRAO_V1.findall()`, 
 ## 5. Versão Final, Execução e Limitações
 
 ### Comando para Executar no Terminal
-    python atividade_2_1.py
+    py atividade_2_1.py
 
 ### Resultado Obtido no Terminal
     Todos os testes passaram com sucesso!
