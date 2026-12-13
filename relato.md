@@ -109,4 +109,4 @@ Ao executar a bateria de testes localmente no Python com `PADRAO_V1.findall()`, 
 ---
 
 ## 6. Declaração de Uso de IA e Privacidade
-Utilizamos ferramenta de IA generativa para propor a expressão regular inicial e auxiliar no refinamento após diagnosticar o erro de grupo de captura em `re.findall()`. Nenhum dado pessoal ou registro real foi compartilhado nos prompts (apenas exemplos sintéticos). Todo o código foi executado, testado localmente com casos de borda e revisado pela dupla.
+Utilizamos ferramenta de IA generativa para propor a expressão regular inicial, auxiliar a formatar o relato e auxiliar no refinamento após diagnosticar o erro de grupo de captura em `re.findall()`. Nenhum dado pessoal ou registro real foi compartilhado nos prompts (apenas exemplos sintéticos). Todo o código foi executado, testado localmente com casos de borda e revisado pela dupla.
